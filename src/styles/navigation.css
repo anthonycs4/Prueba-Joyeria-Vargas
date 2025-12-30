@@ -1,0 +1,142 @@
+/* Premium Navigation Styles */
+
+/* Glass Morphism Effect */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Smooth Menu Item Transitions */
+nav a {
+  position: relative;
+  overflow: hidden;
+}
+
+nav a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(129, 216, 208, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+nav a:hover::before {
+  left: 100%;
+}
+
+/* Premium Hover Effects for Social Icons */
+nav button:hover,
+nav a[aria-label]:hover {
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.4));
+}
+
+/* Shopping Bag Animation */
+@keyframes bagShake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+.shopping-bag-icon:hover {
+  animation: bagShake 0.5s ease-in-out;
+}
+
+/* Mobile Menu Overlay Blur */
+.mobile-menu-overlay {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Smooth Logo Glow */
+@keyframes logoGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.6));
+  }
+}
+
+.logo-glow {
+  animation: logoGlow 3s ease-in-out infinite;
+}
+
+/* Badge Pulse Animation */
+@keyframes badgePulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 2px 8px rgba(129, 216, 208, 0.4);
+  }
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 4px 16px rgba(129, 216, 208, 0.6);
+  }
+}
+
+.cart-badge {
+  animation: badgePulse 2s ease-in-out infinite;
+}
+
+/* Sticky Navigation Shadow Transition */
+nav.scrolled {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Menu Item Active State Glow */
+nav a.active {
+  text-shadow: 0 0 20px rgba(129, 216, 208, 0.5);
+}
+
+/* Mobile Menu Gradient Animation */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.mobile-menu-gradient {
+  background: linear-gradient(135deg, #81D8D0, #6BC2BA, #5BB4AC, #81D8D0);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+}
+
+/* Underline Animation Enhancement */
+.menu-underline {
+  transform-origin: left center;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.menu-underline:hover {
+  background: linear-gradient(90deg, #81D8D0 0%, #D4AF37 100%);
+}
+
+/* Premium Focus States */
+nav button:focus-visible,
+nav a:focus-visible {
+  outline: 2px solid #81D8D0;
+  outline-offset: 4px;
+  border-radius: 4px;
+  transition: outline-offset 0.2s ease;
+}
+
+/* Close Button Hover Effect */
+.close-button {
+  transition: all 0.3s ease;
+}
+
+.close-button:hover {
+  transform: rotate(90deg) scale(1.1);
+  filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.6));
+}
